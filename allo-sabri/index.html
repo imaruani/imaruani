@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Allo Sabri</title>
-<meta name="claude:search" content="Site d'Allo Sabri, organisme de formation aux métiers techniques pour les hôtels, spas et lieux de bien-être : électricité, plomberie, climatisation, piscine, sécurité. On y découvre le parcours Référent technique hôtelier, le catalogue de modules, un test d'éligibilité au financement OPCO, les livrables remis aux stagiaires, la FAQ et un formulaire de demande avec contact WhatsApp. Style premium hôtellerie, bordeaux et bleu électrique, avec une coupe illustrée d'un hôtel et une comparaison avant/après d'une panne.">
+<meta name="claude:search" content="Site d'Allo Sabri, organisme de formation aux métiers techniques pour les hôtels, spas, centres wellness et centres dentaires : électricité, plomberie, climatisation, piscine, sécurité. On y découvre le parcours Référent technique hôtelier, le catalogue de modules, un test d'éligibilité au financement OPCO, les livrables remis aux stagiaires, la FAQ et un formulaire de demande avec contact WhatsApp. Style premium hôtellerie, bordeaux et bleu électrique, avec une coupe illustrée d'un hôtel et une comparaison avant/après d'une panne.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -85,7 +85,7 @@ nav .btn{min-height:44px;padding:0 18px}
 .col.b .tl i{color:#9fb4ff}
 .col.b p{color:var(--onm)}
 .note{font-size:13px;color:var(--mut);margin-top:16px}
-.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
 .who article{background:var(--soft);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
 .who svg{width:48px;height:48px}
 .who p{color:var(--mut)}
@@ -114,7 +114,10 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.65em;width:10px;heig
 .two h4{margin:0 0 8px;font-size:17px}
 .two p{color:var(--mut)}
 .fa{display:flex;gap:12px;flex-wrap:wrap;padding:0 clamp(20px,3vw,36px) clamp(20px,3vw,36px)}
-.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mod.cta-m{background:var(--wine);color:var(--on);border-color:var(--wine)}
+.mod.cta-m p{color:var(--onm)}
+.mod.cta-m h3{color:#fff}
 .mod{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s}
 .mod:hover{border-color:var(--blueT)}
 .mod .tag{display:flex;justify-content:space-between;gap:10px;color:var(--mut);font-weight:700;font-size:14px}
@@ -123,7 +126,7 @@ ul.dash li::before{content:"";position:absolute;left:0;top:.65em;width:10px;heig
 .mic svg{width:26px;height:26px}
 .sim{background:var(--soft)}
 .sgrid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);align-items:stretch}
-.qs{display:grid;gap:22px}
+.qs{display:grid;gap:22px;align-content:start}
 .q{display:grid;gap:10px}
 .q>b{font-size:17px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
@@ -209,14 +212,14 @@ footer a{text-decoration:none}
 .wa{position:fixed;right:20px;bottom:20px;z-index:20;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px 0 16px;border-radius:999px;background:#1f9d55;color:#fff;font-weight:800;text-decoration:none;box-shadow:0 6px 20px #0003}
 .wa svg{width:24px;height:24px}
 .mbar{display:none}
-@media(max-width:1080px){.kit{grid-template-columns:repeat(3,minmax(0,1fr))}.si{grid-template-columns:repeat(2,minmax(0,1fr))}.meta{grid-template-columns:repeat(3,minmax(0,1fr))}.meta div:nth-child(3){border-right:0}.meta div:nth-child(-n+3){border-bottom:1px solid var(--line)}.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:980px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}.mods{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps div{padding-bottom:32px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1080px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}.kit{grid-template-columns:repeat(3,minmax(0,1fr))}.si{grid-template-columns:repeat(2,minmax(0,1fr))}.meta{grid-template-columns:repeat(3,minmax(0,1fr))}.meta div:nth-child(3){border-right:0}.meta div:nth-child(-n+3){border-bottom:1px solid var(--line)}.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps div{padding-bottom:32px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.pp,.quotes{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hgrid,.head,.team,.faq,.contact,.sgrid,.vs{grid-template-columns:minmax(0,1fr)}.links{display:none}nav .btn{margin-left:auto}.hero .top{grid-template-columns:minmax(0,1fr)}.portrait{aspect-ratio:16/11}.fh{grid-template-columns:minmax(0,1fr)}.badge{justify-self:start}}
 @media(max-width:600px){.wa{display:none}.si,.kit{grid-template-columns:minmax(0,1fr)}.pil div{grid-template-columns:4.2em minmax(0,1fr)}nav .btn{padding:0 14px;font-size:15px}nav .wrap{gap:12px}.logo{font-size:20px}.who,.mods,.meth,.steps,.vals,form,.days,.two{grid-template-columns:minmax(0,1fr)}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.meta div{border-right:0;border-bottom:1px solid var(--line)}footer .wrap{grid-template-columns:minmax(0,1fr)}.lede{font-size:17px}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}.tl li{grid-template-columns:4.4em 16px minmax(0,1fr);gap:10px}.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--wine);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));gap:10px;box-shadow:0 -1px 0 #ffffff22}.mbar .btn{flex:1;min-height:46px;font-size:15px}body{padding-bottom:70px}}
 </style>
 </head>
 <body>
-<div class="top-bar">Formations finançables par votre OPCO, AKTO pour l'hôtellerie-restauration. <a href="#eligibilite">Tester mon éligibilité</a></div>
+<div class="top-bar">Hôtels, spas, centres wellness et dentaires : formations finançables par votre OPCO. <a href="#eligibilite">Tester mon éligibilité</a></div>
 <nav>
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Allo Sabri, accueil">
@@ -324,7 +327,7 @@ footer a{text-decoration:none}
         </svg>
       </figure>
       <div class="aside">
-        <p class="lede">Allo Sabri forme les responsables techniques, agents de maintenance, gouvernantes et adjoints de direction des hôtels et des spas aux pannes du quotidien. Électricité, plomberie, clim, piscine : ils diagnostiquent, réparent ce qui peut l'être en interne et n'appellent la société de maintenance que quand c'est vraiment nécessaire.</p>
+        <p class="lede">Allo Sabri forme les responsables techniques, agents de maintenance, gouvernantes, adjoints de direction et gérants des hôtels, spas, centres wellness et centres dentaires aux pannes du quotidien. Électricité, plomberie, clim, piscine : ils diagnostiquent, réparent ce qui peut l'être en interne et n'appellent la société de maintenance que quand c'est vraiment nécessaire.</p>
         <div class="chips"><span>Pratique</span><span>Petits groupes</span><span>Sur site</span><span>Finançable OPCO</span><span>Habilitation BS/BE</span></div>
         <div class="cta">
           <a class="btn b1" href="#eligibilite">Tester mon éligibilité OPCO</a>
@@ -340,7 +343,7 @@ footer a{text-decoration:none}
   </div>
 </header>
 
-<div class="strip"><div class="wrap"><small>Conçu pour</small><span>Hôtels 3 à 5 étoiles</span><span>Palaces</span><span>Spas et thalassos</span><span>Résidences de tourisme</span><span>Groupes hôteliers</span></div></div>
+<div class="strip"><div class="wrap"><small>Conçu pour</small><span>Hôtels 3 à 5 étoiles</span><span>Palaces</span><span>Spas et thalassos</span><span>Centres wellness</span><span>Centres dentaires</span><span>Résidences de tourisme</span></div></div>
 
 <section class="band" id="parti-pris">
   <div class="wrap pp">
@@ -589,9 +592,9 @@ footer a{text-decoration:none}
   <div class="wrap">
     <div>
       <a class="logo" href="#top" style="color:#fff">Allo Sabri</a>
-      <p style="margin-top:10px;max-width:34ch">Formation aux métiers techniques pour l'hôtellerie, les spas et le bien-être. Partout en France.</p>
+      <p style="margin-top:10px;max-width:34ch">Formation aux métiers techniques pour l'hôtellerie, les spas, le wellness et les centres dentaires. Partout en France.</p>
     </div>
-    <div><h4>Formations</h4><ul><li><a href="#parcours">Référent technique hôtelier</a></li><li><a href="#modules">Électricité</a></li><li><a href="#modules">Plomberie</a></li><li><a href="#modules">Piscine et spa</a></li></ul></div>
+    <div><h4>Formations</h4><ul><li><a href="#parcours">Référent technique hôtelier</a></li><li><a href="#modules">Électricité</a></li><li><a href="#modules">Plomberie</a></li><li><a href="#modules">Piscine, spa et wellness</a></li><li><a href="#modules">Centres dentaires</a></li></ul></div>
     <div><h4>Allo Sabri</h4><ul><li><a href="#equipe">L'équipe</a></li><li><a href="#eligibilite">Financement OPCO</a></li><li><a href="#faq">Questions</a></li></ul></div>
     <div><h4>Contact</h4><ul><li>01 23 45 67 89</li><li>contact@allosabri.fr</li><li><a href="#contact">Demander un devis</a></li></ul></div>
   </div>
@@ -610,6 +613,7 @@ const tlB=[['21 h 10','Le client signale une fuite. Le veilleur ouvre la fiche r
 const tl=a=>a.map(x=>`<li><time>${x[0]}</time><i></i><p>${x[1]}</p></li>`).join('');
 $('tlA').innerHTML=tl(tlA);$('tlB').innerHTML=tl(tlB);
 const ic={
+  dent:'<path d="M7 4c-2 0-3.5 1.6-3.5 4 0 3 1.5 4.5 2 7 .4 2 .8 5 2.2 5 1.6 0 1.4-4.5 4.3-4.5s2.7 4.5 4.3 4.5c1.4 0 1.8-3 2.2-5 .5-2.5 2-4 2-7 0-2.4-1.5-4-3.5-4-2 0-3 1-5 1s-3-1-5-1z" fill="#fff6f3"/>',
   elec:'<path d="M14 3L6 14h6l-2 7 8-11h-6z" fill="#fff6f3"/>',
   eau:'<path d="M12 3c-4 6-6 9-6 12a6 6 0 0012 0c0-3-2-6-6-12z" fill="#fff6f3"/>',
   air:'<g fill="none" stroke="#fff6f3" stroke-width="2.2" stroke-linecap="round"><path d="M3 9h11a3 3 0 10-3-3"/><path d="M3 14h15a3 3 0 11-3 3"/></g>',
@@ -621,11 +625,12 @@ const mods=[
   {i:'elec',t:'Électricité du quotidien',d:'14 h, 2 jours',p:['Lire et réarmer un tableau, isoler le circuit en défaut','Prises, interrupteurs, luminaires, LED','Habilitation électrique BS / BE manœuvre','Ce qu\'on ne touche jamais']},
   {i:'eau',t:'Plomberie et sanitaires',d:'14 h, 2 jours',p:['Fuites, robinetterie, mitigeurs thermostatiques','Déboucher sans abîmer : siphons, WC, évacuations','Couper l\'eau d\'une chambre ou d\'un étage','Prévention légionelle et relevés de température']},
   {i:'air',t:'Climatisation et chauffage',d:'7 h, 1 jour',p:['Comprendre un système VRV ou ventilo-convecteur','Filtres, bacs, relance d\'une unité','Bruit, odeur, eau qui goutte : diagnostiquer','Préparer l\'intervention du frigoriste']},
-  {i:'spa',t:'Piscine, spa et hammam',d:'14 h, 2 jours',p:['Équilibre de l\'eau : pH, chlore, TAC','Filtration, lavage de filtre, pompes doseuses','Générateur de vapeur, sauna : entretien','Carnet sanitaire et contrôles ARS']},
+  {i:'spa',t:'Spa, wellness et piscine',d:'14 h, 2 jours',p:['Équilibre de l\'eau : pH, chlore, TAC','Filtration, bains nordiques, jacuzzis','Hammam, sauna, douches sensorielles','Carnet sanitaire et contrôles ARS']},
   {i:'feu',t:'Sécurité incendie ERP',d:'7 h, 1 jour',p:['Lire le SSI et réagir à une alarme','Extincteurs, désenfumage, issues de secours','Registre de sécurité et commission','Rôle de l\'équipe technique à l\'évacuation']},
-  {i:'out',t:'Petite maintenance des chambres',d:'7 h, 1 jour',p:['Serrures électroniques, gâches, ferme-portes','Joints silicone, retouches, fixations','Mobilier, rideaux, stores, TV','Organiser sa tournée préventive']}
+  {i:'out',t:'Petite maintenance des locaux',d:'7 h, 1 jour',p:['Chambres, cabines de soin, salles d\'attente','Serrures électroniques, ferme-portes','Joints silicone, retouches, fixations','Organiser sa tournée préventive']},
+  {i:'dent',t:'Centres dentaires : la technique au quotidien',d:'14 h, 2 jours',p:['Compresseur et air comprimé : purges, filtres, sécheur','Aspiration : filtres, séparateur d\'amalgame','Eau des units : désinfection et contrôles','Ce qui reste au technicien agréé du fabricant']}
 ];
-$('modList').innerHTML=mods.map(m=>`<article class="mod"><div class="mic"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[m.i]}</svg></div><h3>${m.t}</h3><div class="tag"><span>Sur site · Finançable OPCO</span><b>${m.d}</b></div><ul class="dash">${m.p.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+$('modList').innerHTML=mods.map(m=>`<article class="mod"><div class="mic"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[m.i]}</svg></div><h3>${m.t}</h3><div class="tag"><span>Sur site · OPCO</span><b>${m.d}</b></div><ul class="dash">${m.p.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('')+`<article class="mod cta-m"><h3>Votre équipement n'est pas dans la liste ?</h3><p>Cabine de cryothérapie, balnéo, stérilisation, cuisine professionnelle : on construit un module sur mesure à partir de vos installations.</p><a class="btn b1" href="#contact" style="align-self:flex-start">Nous en parler</a></article>`;
 const days=[
   ['Jour 1','Électricité, les bases sûres',['Lire un tableau, différentiels et disjoncteurs','Consignation et habilitation BS / BE','Remplacer prises et luminaires']],
   ['Jour 2','Plomberie et sanitaires',['Couper, vidanger, remettre en eau','Fuites, joints, mitigeurs, chasses','Débouchages et évacuations']],
@@ -636,7 +641,7 @@ const days=[
 $('days').innerHTML=days.map(d=>`<div class="day"><small>${d[0]}</small><h4>${d[1]}</h4><ul class="dash">${d[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 const si=[
   ['Le dépanneur','Vous appelez une société de maintenance pour une chasse d\'eau ou un disjoncteur.'],
-  ['Les chambres bloquées','Des chambres restent hors service en attendant un intervenant.'],
+  ['Les fauteuils à l\'arrêt','Une chambre, une cabine de soin ou un fauteuil dentaire reste bloqué en attendant un intervenant.'],
   ['Les nuits seules','Vos équipes de nuit sont démunies face à la moindre panne.'],
   ['Les devis opaques','Vous ne savez pas toujours si le devis d\'un prestataire est justifié.']
 ];
@@ -657,11 +662,12 @@ const who=[
   {t:'Responsables techniques et agents de maintenance',d:'Gagner en autonomie, sécuriser vos gestes, moins dépendre des prestataires.',s:'<rect x="8" y="20" width="32" height="20" rx="4" fill="#5b0f1e"/><path d="M18 20v-4a6 6 0 0112 0v4" fill="none" stroke="#2f5bff" stroke-width="3"/>'},
   {t:'Adjoints et directeurs d\'exploitation',d:'Comprendre vos installations pour piloter vos prestataires et vos coûts.',s:'<path d="M8 40V22l16-12 16 12v18z" fill="#5b0f1e"/><rect x="20" y="28" width="8" height="12" fill="#fff6f3"/><circle cx="36" cy="14" r="6" fill="#2f5bff"/>'},
   {t:'Gouvernantes et veilleurs de nuit',d:'Sécuriser et régler les petites pannes sans bloquer une chambre.',s:'<rect x="10" y="10" width="28" height="30" rx="4" fill="#5b0f1e"/><path d="M16 22h16M16 30h10" stroke="#fff6f3" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="12" r="6" fill="#2f5bff"/>'},
-  {t:'Spa managers et équipes bien-être',d:'Une eau parfaite et des équipements toujours prêts à accueillir.',s:'<path d="M6 34q6-6 12 0t12 0t12 0" fill="none" stroke="#2f5bff" stroke-width="3" stroke-linecap="round"/><path d="M24 28c-8-6-8-14 0-20 8 6 8 14 0 20z" fill="#5b0f1e"/>'}
+  {t:'Spas et centres wellness',d:'Gérants, spa managers et praticiens : une eau parfaite et des équipements toujours prêts.',s:'<path d="M6 34q6-6 12 0t12 0t12 0" fill="none" stroke="#2f5bff" stroke-width="3" stroke-linecap="round"/><path d="M24 28c-8-6-8-14 0-20 8 6 8 14 0 20z" fill="#5b0f1e"/>'},
+  {t:'Centres dentaires',d:'Gérants, responsables de centre et assistantes : un plateau technique qui ne s\'arrête pas.',s:'<path d="M15 9c-4 0-7 3-7 8 0 6 3 9 4 14 1 4 2 10 5 10 3 0 3-9 7-9s4 9 7 9c3 0 4-6 5-10 1-5 4-8 4-14 0-5-3-8-7-8-4 0-6 2-9 2s-5-2-9-2z" fill="#5b0f1e"/><circle cx="38" cy="10" r="6" fill="#2f5bff"/>'}
 ];
 $('whoList').innerHTML=who.map(w=>`<article><svg viewBox="0 0 48 48" aria-hidden="true">${w.s}</svg><h3>${w.t}</h3><p>${w.d}</p></article>`).join('');
 const Q=[
-  {k:'sect',q:'Votre établissement',o:[['hot','Hôtel, résidence ou restaurant'],['spa','Spa ou centre bien-être'],['oth','Autre secteur']]},
+  {k:'sect',q:'Votre établissement',o:[['hot','Hôtel, résidence ou restaurant'],['spa','Spa ou centre wellness'],['dent','Centre ou cabinet dentaire'],['oth','Autre secteur']]},
   {k:'size',q:'Effectif total de l\'entreprise',o:[['s','Moins de 11 salariés'],['m','11 à 49 salariés'],['l','50 salariés et plus']]},
   {k:'who',q:'Qui souhaitez-vous former ?',o:[['sal','Des salariés'],['me','Moi-même, dirigeant non salarié']]}
 ];
@@ -670,7 +676,7 @@ $('qs').innerHTML=Q.map(q=>`<div class="q"><b>${q.q}</b><div class="opts" role="
 const R=()=>{
   document.querySelectorAll('.opts button').forEach(b=>b.setAttribute('aria-pressed',ans[b.dataset.k]===b.dataset.v));
   let big,txt,li;
-  const opco=ans.sect==='hot'?'l\'OPCO AKTO':ans.sect==='spa'?'votre OPCO (souvent AKTO ou l\'OPCO EP selon votre convention collective)':'l\'OPCO de votre branche';
+  const opco={hot:'l\'OPCO AKTO',spa:'votre OPCO (souvent AKTO ou l\'OPCO EP selon votre convention collective)',dent:'votre OPCO (l\'OPCO EP pour les cabinets dentaires, l\'OPCO Santé pour la plupart des centres de santé)',oth:'l\'OPCO de votre branche'}[ans.sect];
   if(ans.who==='me'){big='Financement possible par votre fonds d\'assurance formation';txt='Un dirigeant non salarié ne dépend pas de l\'OPCO mais d\'un fonds comme l\'AGEFICE ou le FAF de sa profession. On vérifie avec vous.';li=['Vos salariés, eux, relèvent de '+opco,'Le diagnostic gratuit permet de tout cadrer']}
   else if(ans.size==='l'){big='Financement à étudier avec vous';txt='Au-delà de 50 salariés, la formation est en général financée sur votre plan de développement des compétences. Certaines branches, dont l\'hôtellerie, prévoient des fonds conventionnels mobilisables auprès de '+opco+'.';li=['On vous aide à identifier les fonds disponibles','Programme et devis au format OPCO fournis','Tarif dégressif pour les groupes']}
   else{big='Bonne nouvelle : prise en charge probable';txt='Les entreprises de moins de 50 salariés bénéficient en général d\'un financement de '+opco+' au titre du plan de développement des compétences, dans la limite des plafonds en vigueur.';li=['Reste à charge réduit, voire nul','On prépare le programme et le devis','Demande à déposer avant le début de la formation']}
@@ -680,10 +686,11 @@ $('qs').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');
 R();
 const faq=[
   ['Faut-il des connaissances techniques au départ ?','Non. Les modules commencent par les bases et s\'adaptent au niveau du groupe grâce à un questionnaire de positionnement avant la formation.'],
-  ['Comment fonctionne le financement par l\'OPCO ?','Votre entreprise cotise à un OPCO, en général AKTO dans l\'hôtellerie-restauration. Selon votre effectif et les fonds disponibles, il prend en charge tout ou partie du coût. Nous préparons le programme et le devis, vous déposez la demande avant le démarrage, et nous fournissons ensuite toutes les pièces justificatives.'],
+  ['Comment fonctionne le financement par l\'OPCO ?','Votre entreprise cotise à un OPCO, en général AKTO dans l\'hôtellerie-restauration, l\'OPCO EP pour les cabinets dentaires et l\'esthétique, l\'OPCO Santé pour les centres de santé. Selon votre effectif et les fonds disponibles, il prend en charge tout ou partie du coût. Nous préparons le programme et le devis, vous déposez la demande avant le démarrage, et nous fournissons ensuite toutes les pièces justificatives.'],
   ['La formation remplace-t-elle nos sociétés de maintenance ?','Non, elle vous rend plus autonomes sur les interventions simples et fréquentes, et vous aide à mieux briefer vos prestataires pour le reste. Les travaux réglementés et les contrôles obligatoires restent confiés à des professionnels habilités.'],
   ['Pouvez-vous former nos équipes de nuit ?','Oui. Nous organisons des sessions en horaires adaptés pour les veilleurs et réceptionnistes de nuit, souvent seuls face à une panne.'],
   ['Où et quand intervenez-vous ?','Partout en France métropolitaine, dans votre établissement, à des dates calées sur vos périodes creuses.'],
+  ['Formez-vous aussi les spas, centres wellness et centres dentaires ?','Oui. Les équipements changent, les réflexes restent : électricité, eau, air, traitement de l\'eau, compresseurs et aspiration. Dans un centre dentaire, on forme aux gestes du quotidien (purges, filtres, contrôles, premier diagnostic) ; la maintenance réglementaire des dispositifs médicaux reste confiée au fabricant ou à son technicien agréé.'],
   ['Quel est le délai pour démarrer ?','Comptez en général 3 à 6 semaines entre le premier appel et le premier jour de formation, le temps d\'obtenir l\'accord de prise en charge de votre OPCO.'],
   ['Combien coûte la formation ?','Le tarif dépend du nombre de jours et de participants. Vous recevez un devis détaillé après le diagnostic. Avec une prise en charge OPCO, le reste à charge peut être réduit, voire nul.'],
   ['Un participant est en situation de handicap, comment faire ?','Signalez-le dès la demande. Notre référent handicap étudie avec vous les adaptations nécessaires : rythme, supports, accessibilité des postes de pratique.'],
