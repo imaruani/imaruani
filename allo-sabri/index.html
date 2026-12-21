@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sabri</title>
-<meta name="claude:search" content="Site de Sabri, organisme de formation technique pour l'hospitality, le wellness et le medical : électricité, plomberie, spa et wellness, sécurité incendie. Page sombre au style technique : grille de plan, police à chasse fixe, photo d'un technicien entourée d'écrans de diagnostic, formateurs avec 10 ans d'expérience, certification Qualiopi, financement OPCO, quatre modules, approche et formulaire.">
+<meta name="claude:search" content="Site de Sabri, organisme de formation technique pour l'hôtellerie, le bien-être et le médical : électricité, plomberie, spa et bien-être, sécurité incendie. Page sombre au style technique : grille de plan, police à chasse fixe, photo d'un technicien entourée d'écrans de diagnostic, formateurs avec 10 ans d'expérience, certification Qualiopi, déroulé en trois étapes, quatre modules, approche et formulaire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -86,6 +86,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:15px}
 .sect span{font:500 14px 'Geist Mono',monospace;letter-spacing:.04em;text-transform:uppercase;padding:10px 16px;border-radius:8px;border:1px solid var(--line2);background:var(--panel);color:#c9d6f2;white-space:nowrap}
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
 .head p{color:var(--mut);font-size:18px}
+.head:not(:has(>p)){grid-template-columns:minmax(0,1fr)}.head:not(:has(>p)) h2{max-width:22ch}
 .panel{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:28px;transition:border-color .2s}
 .panel:hover{border-color:var(--line2)}
 .panel p{color:var(--mut);font-size:16px}
@@ -111,7 +112,6 @@ nav .btn{min-height:40px;padding:0 18px;font-size:15px}
 .card{display:grid;gap:14px;align-content:start}
 .card .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .code{font:500 12px 'Geist Mono',monospace;letter-spacing:.06em;color:var(--sky);border:1px solid var(--line2);border-radius:6px;padding:4px 10px}
-.dur{font:12px 'Geist Mono',monospace;color:var(--dim);letter-spacing:.06em}
 .ico{width:44px;height:44px;border-radius:10px;background:var(--panel);border:1px solid var(--line2);display:grid;place-items:center;color:var(--sky)}
 .ico svg{width:22px;height:22px}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:14px;align-items:stretch}
@@ -151,7 +151,7 @@ footer .logo{font-size:17px;color:var(--ink)}
     </a>
     <div class="links">
       <a href="#equipe"><span>01</span>Formateurs</a>
-      <a href="#financement"><span>02</span>Financement</a>
+      <a href="#deroule"><span>02</span>Déroulé</a>
       <a href="#formations"><span>03</span>Formations</a>
       <a href="#approche"><span>04</span>Approche</a>
     </div>
@@ -163,9 +163,9 @@ footer .logo{font-size:17px;color:var(--ink)}
   <div class="grid-bg"></div><div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="label"><b></b>Formation technique · Hospitality · Wellness · Medical</span>
+      <span class="label"><b></b>Formation technique · Hôtellerie · Bien-être · Médical</span>
       <h1>Formez vos équipes à <em>résoudre les pannes</em> du quotidien.</h1>
-      <p class="lede">Électricité, plomberie, spa, sécurité incendie : des formations pratiques, sur vos installations, finançables par votre OPCO.</p>
+      <p class="lede">Électricité, plomberie, spa, sécurité incendie : des formations pratiques, animées par des professionnels du terrain.</p>
       <div class="cta">
         <a class="btn b1" href="#contact">Nous contacter <span class="ar" aria-hidden="true">→</span></a>
         <a class="btn b2" href="#formations">Voir les modules</a>
@@ -173,7 +173,7 @@ footer .logo{font-size:17px;color:var(--ink)}
       <div class="specs mono">
         <div><small>Pratique</small><strong>70 %</strong></div>
         <div><small>Expérience</small><strong>10 ans</strong></div>
-        <div><small>Financement</small><strong>OPCO</strong></div>
+        <div><small>Modules</small><strong>4</strong></div>
       </div>
       <div class="qualiopi"><img src="img/qualiopi.png" alt="Logo Qualiopi, processus certifié, République française" onerror="this.remove()"><div class="seal" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><b>Organisme certifié Qualiopi</b><span>Certification délivrée au titre des actions de formation</span></div></div>
     </div>
@@ -185,7 +185,7 @@ footer .logo{font-size:17px;color:var(--ink)}
         <div class="row"><span>Différentiel</span><b>30 mA</b></div>
         <div class="row"><span>Statut</span><b class="okc">● Rétabli</b></div>
       </div>
-      <div class="hud h2" aria-hidden="true"><small>Module Électricité</small><div class="row"><span>Progression</span><b>Jour 2/2</b></div><div class="bar"><i></i></div></div>
+      <div class="hud h2" aria-hidden="true"><small>Module Électricité</small><div class="row"><span>Progression</span><b>70 %</b></div><div class="bar"><i></i></div></div>
       <div class="hud h3" aria-hidden="true"><span>ÉLEC</span><span>PLOMB</span><span>SPA</span><span>SSI</span></div>
     </div>
   </div>
@@ -194,7 +194,7 @@ footer .logo{font-size:17px;color:var(--ink)}
 <section class="statement" aria-label="Notre promesse">
   <div class="wrap">
     <h2>La panne est réglée <em>avant que le client ne la remarque.</em></h2>
-    <div class="sect"><span>Hospitality</span><span>Wellness</span><span>Medical</span></div>
+    <div class="sect"><span>Hôtellerie</span><span>Bien-être</span><span>Médical</span></div>
   </div>
 </section>
 
@@ -207,21 +207,20 @@ footer .logo{font-size:17px;color:var(--ink)}
     </div>
     <div class="xp">
       <strong>10<span>ans de terrain</span></strong>
-      <ul><li><b>Hôtellerie</b><span>Maintenance au quotidien</span></li><li><b>Spa et wellness</b><span>Équipements de soin</span></li><li><b>ERP</b><span>Sécurité et conformité</span></li></ul>
+      <ul><li><b>Hôtellerie</b><span>Maintenance au quotidien</span></li><li><b>Spa et bien-être</b><span>Équipements de soin</span></li><li><b>ERP</b><span>Sécurité et conformité</span></li></ul>
     </div>
   </div>
 </section>
 
-<section class="band" id="financement" style="padding-top:0">
+<section class="band" id="deroule" style="padding-top:0">
   <div class="wrap fin">
     <div class="head">
-      <div><span class="eyebrow"><span>02</span> / Financement</span><h2>Une formation prise en charge <em>par votre OPCO.</em></h2></div>
-      <p>AKTO pour l'hôtellerie, OPCO EP ou OPCO Santé pour le bien-être et le médical, selon votre convention collective. Certifiés Qualiopi, nous montons le dossier, vous le validez.</p>
+      <div><span class="eyebrow"><span>02</span> / Déroulé</span><h2>Une démarche <em>simple, en trois étapes.</em></h2></div>
     </div>
     <div class="steps">
       <div class="panel step"><small>ÉTAPE 01</small><h3>Premier échange</h3><p>Nous faisons le point sur vos besoins, vos équipements et vos pannes récurrentes.</p></div>
-      <div class="panel step"><small>ÉTAPE 02</small><h3>Dossier OPCO</h3><p>Programme et devis conformes, prêts à être déposés avant le démarrage.</p></div>
-      <div class="panel step"><small>ÉTAPE 03</small><h3>Formation</h3><p>Sur site, avec remise des attestations nécessaires au remboursement.</p></div>
+      <div class="panel step"><small>ÉTAPE 02</small><h3>Programme sur mesure</h3><p>Nous choisissons avec vous les modules adaptés à vos équipements et à vos équipes.</p></div>
+      <div class="panel step"><small>ÉTAPE 03</small><h3>Formation</h3><p>Des sessions pratiques, centrées sur les pannes que vos équipes rencontrent vraiment.</p></div>
     </div>
     <div class="elig">
       <p><b></b>Un projet de formation ? Parlons-en, sans engagement.</p>
@@ -234,7 +233,6 @@ footer .logo{font-size:17px;color:var(--ink)}
   <div class="wrap">
     <div class="head">
       <div><span class="eyebrow"><span>03</span> / Formations</span><h2>Quatre modules, <em>adaptés à vos installations.</em></h2></div>
-      <p>Des sessions de 1 à 2 jours, en groupes de 4 à 10 participants, à combiner selon vos besoins.</p>
     </div>
     <div class="cards c4" id="modList"></div>
   </div>
@@ -244,12 +242,11 @@ footer .logo{font-size:17px;color:var(--ink)}
   <div class="wrap">
     <div class="head">
       <div><span class="eyebrow"><span>04</span> / Notre approche</span><h2>Une pédagogie <em>de terrain.</em></h2></div>
-      <p>Peu de théorie, beaucoup de pratique. Nos formateurs interviennent dans votre établissement et travaillent directement sur vos installations.</p>
     </div>
     <div class="cards">
       <div class="panel card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></div><h3>Autonomie</h3><p>Vos équipes traitent en interne les pannes courantes, sans attendre d'intervention extérieure.</p></div>
-      <div class="panel card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>Sur site</h3><p>La formation se déroule chez vous, sur vos tableaux électriques, sanitaires et équipements.</p></div>
-      <div class="panel card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3.5v5.5c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6.5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Sécurité</h3><p>Habilitation électrique incluse, et des repères clairs sur ce qui relève d'un professionnel habilité.</p></div>
+      <div class="panel card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Pratique</h3><p>Des cas réels, tirés du quotidien d'un hôtel, d'un spa ou d'un cabinet, et des gestes repris dès le lendemain.</p></div>
+      <div class="panel card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3.5v5.5c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6.5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Sécurité</h3><p>Préparation à l'habilitation électrique, et des repères clairs sur ce qui relève d'un professionnel habilité.</p></div>
     </div>
   </div>
 </section>
@@ -277,7 +274,7 @@ footer .logo{font-size:17px;color:var(--ink)}
 </section>
 
 <footer>
-  <div class="wrap"><span class="logo">Sabri</span><span class="mono">Formation technique · Hospitality · Wellness · Medical</span><span>Certifié Qualiopi · actions de formation</span><span>© 2026 · Mentions légales · Confidentialité</span></div>
+  <div class="wrap"><span class="logo">Sabri</span><span class="mono">Formation technique · Hôtellerie · Bien-être · Médical</span><span>Certifié Qualiopi · actions de formation</span><span>© 2026 · Mentions légales · Confidentialité</span></div>
 </footer>
 
 <script>
@@ -288,10 +285,10 @@ const I=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 const mods=[
   ['<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>','ÉLEC','Électricité','Lecture de tableau, diagnostic de disjonction, remplacement d\'appareillage, habilitation BS/BE.','2 jours'],
   ['<path d="M12 3c-4 6-6 9-6 12a6 6 0 0012 0c0-3-2-6-6-12z"/>','PLOMB','Plomberie','Recherche de fuite, robinetterie, débouchage, coupure et remise en eau.','2 jours'],
-  ['<path d="M7 12c0-3 2-4 2-7"/><path d="M12 12c0-3 2-4 2-7"/><path d="M4 16h16"/><path d="M6 20h12"/>','SPA','Spa et wellness','Entretien courant des hammams, saunas, douches sensorielles et tables de soin.','1 jour'],
+  ['<path d="M7 12c0-3 2-4 2-7"/><path d="M12 12c0-3 2-4 2-7"/><path d="M4 16h16"/><path d="M6 20h12"/>','SPA','Spa et bien-être','Entretien courant des hammams, saunas, douches sensorielles et tables de soin.','1 jour'],
   ['<path d="M12 3c1 4 6 6 6 11a6 6 0 01-12 0c0-3 2-4 3-6 1 2 2 3 3 3 0-3-1-5 0-8z"/>','SSI','Sécurité incendie','SSI, extincteurs, registre de sécurité et procédure d\'évacuation.','1 jour']
 ];
-$('modList').innerHTML=mods.map(m=>`<div class="panel card"><div class="top"><div class="ico">${I(m[0])}</div><span class="code">${m[1]}</span></div><h3>${m[2]}</h3><p>${m[3]}</p><span class="dur">DURÉE · ${m[4].toUpperCase()}</span></div>`).join('');
+$('modList').innerHTML=mods.map(m=>`<div class="panel card"><div class="top"><div class="ico">${I(m[0])}</div><span class="code">${m[1]}</span></div><h3>${m[2]}</h3><p>${m[3]}</p></div>`).join('');
 const f=$('f'),ok=$('ok');
 const say=(t,id)=>{ok.textContent=t;ok.classList.add('show');if(id)$(id).focus()};
 f.addEventListener('submit',e=>{
