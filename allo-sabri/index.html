@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sabri</title>
-<meta name="claude:search" content="Site de Sabri, organisme de formation technique pour l'hospitality, le wellness et le medical : électricité, plomberie, spa et wellness, sécurité incendie. Page sombre au style technique : grille de plan, police à chasse fixe, photo d'un technicien entourée d'écrans de diagnostic, formateurs avec 10 ans d'expérience, financement OPCO, quatre modules, approche et formulaire.">
+<meta name="claude:search" content="Site de Sabri, organisme de formation technique pour l'hospitality, le wellness et le medical : électricité, plomberie, spa et wellness, sécurité incendie. Page sombre au style technique : grille de plan, police à chasse fixe, photo d'un technicien entourée d'écrans de diagnostic, formateurs avec 10 ans d'expérience, certification Qualiopi, financement OPCO, quatre modules, approche et formulaire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -127,6 +127,12 @@ textarea{min-height:110px;resize:vertical}
 ::placeholder{color:#55627e}
 .ok{grid-column:1/-1;background:var(--panel);border:1px solid var(--line2);border-radius:10px;padding:14px 16px;display:none;font-size:16px}
 .ok.show{display:block}
+.qualiopi{display:flex;align-items:center;gap:16px;margin-top:14px;padding:14px 18px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2)}
+.qualiopi img{height:54px;width:auto;background:#fff;border-radius:8px;padding:6px 10px;flex:none}
+.qualiopi .seal{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#5ee6a81a;border:1px solid #5ee6a855;color:var(--ok);flex:none}
+.qualiopi img+.seal{display:none}
+.qualiopi b{display:block;font-weight:600;font-size:16px;letter-spacing:-.01em}
+.qualiopi span{display:block;font:12px/1.5 'Geist Mono',monospace;color:var(--mut)}
 footer{padding:36px max(5vw,16px) 44px;font-size:14px;color:var(--dim)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);padding-top:28px}
 footer .logo{font-size:17px;color:var(--ink)}
@@ -169,6 +175,7 @@ footer .logo{font-size:17px;color:var(--ink)}
         <div><small>Expérience</small><strong>10 ans</strong></div>
         <div><small>Financement</small><strong>OPCO</strong></div>
       </div>
+      <div class="qualiopi"><img src="img/qualiopi.png" alt="Logo Qualiopi, processus certifié, République française" onerror="this.remove()"><div class="seal" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><b>Organisme certifié Qualiopi</b><span>Certification délivrée au titre des actions de formation</span></div></div>
     </div>
     <div class="vis">
       <div class="photo"><img src="img/atelier.jpg" alt="Un technicien teste un appareil électrique avec un multimètre et un tournevis" width="1000" height="1778"></div>
@@ -209,7 +216,7 @@ footer .logo{font-size:17px;color:var(--ink)}
   <div class="wrap fin">
     <div class="head">
       <div><span class="eyebrow"><span>02</span> / Financement</span><h2>Une formation prise en charge <em>par votre OPCO.</em></h2></div>
-      <p>AKTO pour l'hôtellerie, OPCO EP ou OPCO Santé pour le bien-être et le médical, selon votre convention collective. Nous montons le dossier, vous le validez.</p>
+      <p>AKTO pour l'hôtellerie, OPCO EP ou OPCO Santé pour le bien-être et le médical, selon votre convention collective. Certifiés Qualiopi, nous montons le dossier, vous le validez.</p>
     </div>
     <div class="steps">
       <div class="panel step"><small>ÉTAPE 01</small><h3>Premier échange</h3><p>Nous faisons le point sur vos besoins, vos équipements et vos pannes récurrentes.</p></div>
@@ -255,7 +262,7 @@ footer .logo{font-size:17px;color:var(--ink)}
         <h2>Parlons de <em>votre projet.</em></h2>
         <p>Laissez-nous vos coordonnées et quelques mots sur votre besoin. Nous revenons vers vous rapidement.</p>
       </div>
-      <p class="mail">contact@allosabri.fr</p>
+      <div style="display:grid;gap:16px"><div class="qualiopi" style="margin:0"><img src="img/qualiopi.png" alt="Logo Qualiopi, processus certifié, République française" onerror="this.remove()"><div class="seal" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><b>Organisme certifié Qualiopi</b><span>Certification délivrée au titre des actions de formation</span></div></div><p class="mail">contact@allosabri.fr</p></div>
     </div>
     <form id="f" novalidate>
       <label>Nom et prénom<input id="nom" autocomplete="name" required></label>
@@ -270,7 +277,7 @@ footer .logo{font-size:17px;color:var(--ink)}
 </section>
 
 <footer>
-  <div class="wrap"><span class="logo">Sabri</span><span class="mono">Formation technique · Hospitality · Wellness · Medical</span><span>© 2026 · Mentions légales · Confidentialité</span></div>
+  <div class="wrap"><span class="logo">Sabri</span><span class="mono">Formation technique · Hospitality · Wellness · Medical</span><span>Certifié Qualiopi · actions de formation</span><span>© 2026 · Mentions légales · Confidentialité</span></div>
 </footer>
 
 <script>
